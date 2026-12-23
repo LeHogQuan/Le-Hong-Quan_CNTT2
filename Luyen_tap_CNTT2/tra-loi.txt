@@ -1,0 +1,32 @@
+Họ tên Lê Hồng Quân
+Mã sinh viên B26DTCN155
+Lớp CNTT2
+Mã đề A
+
+Câu 1
+Trang có chữ nhưng mất màu vì viết href chưa đúng 
+viết đúng : <link rel="stylesheet" href="css/style.css">
+câu 2. biểu mẫu bỏ sót dữ liệu
+
+1. đường dẫn ban đầu: /tim?buoi=sang
+
+2. sửa html:
+
+<label for="q">từ khóa</label>
+<input id="q" name="q" value="anh pho">
+đường dẫn sau sửa: /tim?q=anh+pho&buoi=sang
+checkbox không được gửi vì chưa tích chọn. input từ khóa ban đầu thiếu name nên không được gửi.
+câu 3. màu chữ
+
+- chữ a: teal
+- chữ b: purple
+
+giải thích: .note có độ ưu tiên cao hơn p.
+
+css thêm cuối tệp:
+
+.note {
+  color: navy;
+}
+
+chữ a đổi sang navy, chữ b vẫn purple.
